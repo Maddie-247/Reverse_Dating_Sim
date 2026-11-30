@@ -69,8 +69,8 @@ MonoBehaviour:
     y: 0
     width: 396.80005
     height: 1004.80005
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 14}
   m_Panes:
   - {fileID: 14}
@@ -301,7 +301,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 43.2
+    y: 0
     width: 2048
     height: 36
   m_SerializedDataModeController:
@@ -555,7 +555,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 675.2
+    y: 620
     width: 1650.2
     height: 382.80005
   m_SerializedDataModeController:
@@ -608,11 +608,9 @@ MonoBehaviour:
     m_LastClickedID:
       m_rawData: 568105584918813358
     m_ExpandedIDs:
-    - m_rawData: 568105589213755780
     - m_rawData: 0
-    - m_rawData: 568105584918813270
-    - m_rawData: 568105584918813272
-    - m_rawData: 568105587066273791
+    - m_rawData: 568105584918813282
+    - m_rawData: 568105584918813284
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -646,8 +644,8 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 568105584918813270
-    - m_rawData: 568105584918813272
+    - m_rawData: 568105584918813282
+    - m_rawData: 568105584918813284
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -732,8 +730,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1651.2001
-    y: 79.200005
+    x: 1652.2
+    y: 24
     width: 395.80005
     height: 978.80005
   m_SerializedDataModeController:
@@ -787,7 +785,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 79.200005
+    y: 24
     width: 256.6
     height: 570
   m_SerializedDataModeController:
@@ -808,8 +806,7 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_rawData: 568105584918813462
+      m_SelectedIDs: []
       m_LastClickedID:
         m_rawData: 0
       m_ExpandedIDs:
@@ -862,8 +859,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 257.6
-    y: 79.200005
+    x: 258.6
+    y: 24
     width: 1391.6
     height: 570
   m_SerializedDataModeController:
@@ -1377,7 +1374,7 @@ MonoBehaviour:
   m_Rotation:
     m_Target: {x: 0.10632311, y: 0.5094264, z: -0.06360711, w: 0.851598}
     speed: 2
-    m_Value: {x: 0.10631859, y: 0.5094048, z: -0.063604414, w: 0.8515619}
+    m_Value: {x: 0.1063231, y: 0.5094264, z: -0.06360711, w: 0.851598}
   m_Size:
     m_Target: 4.5707765
     speed: 2

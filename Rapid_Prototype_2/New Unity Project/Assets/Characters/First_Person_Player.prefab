@@ -225,7 +225,7 @@ MonoBehaviour:
   Controller: {fileID: 1018543001840335444}
   Player: {fileID: 1133509115918700335}
   Speed: 10
-  JumpForce: 10
+  JumpForce: 0
   Sensetivity: 1
   Gravity: 9.81
   Sneak: 0
