@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 2048
     height: 1060.8
   m_ShowMode: 4
-  m_Title: Project
+  m_Title: Scene
   m_RootView: {fileID: 6}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -584,7 +584,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scripts/Scene01
+    - Assets
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -594,9 +594,9 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Scripts/Scene01
+  - Assets
   m_LastFoldersGridSize: -1
-  m_LastProjectPath: C:\Users\451495.LEEDS-ART\Documents\GitHub\Reverse_Dating_Sim\Rapid_Prototype_2\New
+  m_LastProjectPath: C:\Users\443042\Documents\GitHub\Reverse_Dating_Sim\Rapid_Prototype_2\New
     Unity Project
   m_LockTracker:
     m_IsLocked: 0
@@ -604,14 +604,14 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_rawData: 568105584918813610
+    - m_rawData: 568105584918814072
     m_LastClickedID:
-      m_rawData: 568105584918813610
+      m_rawData: 568105584918814072
     m_ExpandedIDs:
-    - m_rawData: 568105589213755774
+    - m_rawData: 568105589213752502
     - m_rawData: 0
-    - m_rawData: 568105584918813522
-    - m_rawData: 568105584918813524
+    - m_rawData: 568105584918814072
+    - m_rawData: 568105584918814074
     - m_rawData: 568105587066273791
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -646,8 +646,8 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 568105584918813522
-    - m_rawData: 568105584918813524
+    - m_rawData: 568105584918814072
+    - m_rawData: 568105584918814074
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -675,10 +675,11 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: []
+    m_SelectedInstanceIDs:
+    - m_rawData: 568105589213750668
     m_LastClickedEntityId:
-      m_rawData: 0
-    m_HadKeyboardFocusLastEvent: 0
+      m_rawData: 568105589213750668
+    m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -807,11 +808,13 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: []
+      m_SelectedIDs:
+      - m_rawData: 568105589213750668
       m_LastClickedID:
-        m_rawData: 0
+        m_rawData: 568105589213750668
       m_ExpandedIDs:
-      - m_rawData: 568105589213756010
+      - m_rawData: 568105589213752270
+      - m_rawData: 568105589213752738
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1323,9 +1326,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 731.0054, y: 171.31186, z: 0}
+    m_Target: {x: 663.34045, y: -49.267296, z: -808.4536}
     speed: 2
-    m_Value: {x: 731.0054, y: 171.31186, z: 0}
+    m_Value: {x: 663.34045, y: -49.267296, z: -808.4536}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1372,17 +1375,17 @@ MonoBehaviour:
     m_gridOpacity: 0.5
     m_NearestPlaneToHandleMode: 0
   m_Rotation:
-    m_Target: {x: 0.0030099987, y: 0.02069451, z: -0.00008487321, w: 0.99982125}
+    m_Target: {x: 0.18024696, y: 0.574548, z: -0.13151546, w: 0.78752214}
     speed: 2
-    m_Value: {x: -0.0030099987, y: -0.02069451, z: 0.00008487321, w: -0.99982125}
+    m_Value: {x: 0.18039727, y: 0.57357913, z: -0.1312937, w: 0.78817874}
   m_Size:
-    m_Target: 412.98935
+    m_Target: 4.5707765
     speed: 2
-    m_Value: 412.98935
+    m_Value: 4.3739486
   m_Ortho:
-    m_Target: 1
+    m_Target: 0
     speed: 2
-    m_Value: 1
+    m_Value: 0
   m_CameraSettings:
     m_Speed: 1
     m_SpeedNormalized: 0.5
