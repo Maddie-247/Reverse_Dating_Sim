@@ -33,6 +33,8 @@ public class Scene01Events : MonoBehaviour
     public TextMeshProUGUI textBox;
     public Image portraitDisplay;
 
+    public Slider affectionMetre;
+
     [Header("Choice UI")]
     public Transform choiceButtonContainer;
     public GameObject choiceButtonPrefab;
