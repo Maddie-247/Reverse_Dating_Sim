@@ -1,22 +1,22 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-451495" at "2026-12-02T11:14:26.7674754Z"
 Built from '6000.5/staging' branch; Version is '6000.5.11f1 (5c3a1087d8e4) revision 6044176'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-451495" at "2026-12-02T08:39:14.8618825Z"
 OS: 'Windows 11  (10.0.26200) Education' Language: 'en' Physical Memory: 130789 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-02T08:39:14Z
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 29376, path: "C:/Program Files/Unity/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+Date: 2026-12-02T11:14:26Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 15660, path: "C:/Program Files/Unity/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              0fbc9630d25644219499393f9e640383
-  Correlation Id:          cfef56ebe6ad8f3b0837b0193b6efa66
-  External correlation Id: 1365868442413967457
+  Session Id:              ffe01e14b9f3462d89219003af92e10a
+  Correlation Id:          82b60ffbead2eda13a11a123cdbad626
+  External correlation Id: 9179213438360152405
   Machine Id:              VpdqbJdhCQzg1zj3R+DwAtQyX4c=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-451495" (connect: 0.00s, validation: 0.00s, handshake: 0.02s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-451495-notifications" at "2026-12-02T08:39:14.8869301Z"
-[Licensing::Module] Licensing Background thread has ended after 0.03s
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-451495-notifications" at "2026-12-02T11:14:26.7918071Z"
+[Licensing::Module] Licensing Background thread has ended after 0.02s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Editor\Unity.exe
@@ -30,9 +30,9 @@ C:/Users/451495.LEEDS-ART/Documents/GitHub/Reverse_Dating_Sim/Rapid_Prototype_2/
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-52433
+57080
 -parentPid
-14704
+20536
 -analyticsCloudUserId
 anonymous
 -analyticsLocalProjectId
@@ -92,12 +92,12 @@ C:/Users/451495.LEEDS-ART/Documents/GitHub/Reverse_Dating_Sim/Rapid_Prototype_2/
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [33308]  Target information:
+Player connection [13344]  Target information:
 
-Player connection [33308]  * "[IP] 10.2.2.210 [Port] 0 [Flags] 2 [Guid] 1914252990 [EditorId] 1914252990 [Version] 1048832 [Id] WindowsEditor(7,bw-drpgamed-11) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [13344]  * "[IP] 10.2.2.210 [Port] 0 [Flags] 2 [Guid] 941674684 [EditorId] 941674684 [Version] 1048832 [Id] WindowsEditor(7,bw-drpgamed-11) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [33308] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [33308] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [13344] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [13344] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 15
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -127,12 +127,12 @@ Mono path[0] = 'C:/Program Files/Unity/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56860
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56340
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.000949 seconds.
+Registered in 0.000873 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -140,22 +140,22 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.299 seconds
-Domain Reload Profiling: 608ms
-	BeginReloadAssembly (78ms)
+- Finished resetting the current domain, in  0.293 seconds
+Domain Reload Profiling: 618ms
+	BeginReloadAssembly (76ms)
 	RebuildCommonClasses (3ms)
 	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (39ms)
-	LoadAllAssembliesAndSetupDomain (178ms)
-		LoadAssemblies (76ms)
-		AnalyzeDomain (131ms)
-			TypeCache.Refresh (131ms)
-				TypeCache.ScanAssembly (121ms)
-	FinalizeReload (299ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (194ms)
+		LoadAssemblies (74ms)
+		AnalyzeDomain (147ms)
+			TypeCache.Refresh (147ms)
+				TypeCache.ScanAssembly (137ms)
+	FinalizeReload (294ms)
 		SetupLoadedEditorAssemblies (0ms)
 			BeforeProcessingInitializeOnLoad (60ms)
 			ProcessInitializeOnLoadAttributes (63ms)
-			ProcessInitializeOnLoadMethodAttributes (132ms)
+			ProcessInitializeOnLoadMethodAttributes (125ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -173,354 +173,148 @@ Native extension for WindowsStandalone target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.269 seconds
-Domain Reload Profiling: 9794ms
-	BeginReloadAssembly (3868ms)
+- Finished resetting the current domain, in  0.256 seconds
+Domain Reload Profiling: 487ms
+	BeginReloadAssembly (119ms)
 		DisableScriptedObjects (6ms)
-		CreateAndSetChildDomain (20ms)
+		CreateAndSetChildDomain (19ms)
 	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (219ms)
-	initialDomainReloadingComplete (5304ms)
-	LoadAllAssembliesAndSetupDomain (127ms)
-		LoadAssemblies (3862ms)
-		AnalyzeDomain (14ms)
-			TypeCache.Refresh (8ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (68ms)
+		LoadAssemblies (60ms)
+		AnalyzeDomain (13ms)
+			TypeCache.Refresh (7ms)
 				TypeCache.ScanAssembly (4ms)
 			BuildScriptInfoCaches (4ms)
-	FinalizeReload (270ms)
+	FinalizeReload (258ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (61ms)
-			ProcessInitializeOnLoadAttributes (48ms)
-			ProcessInitializeOnLoadMethodAttributes (50ms)
+			BeforeProcessingInitializeOnLoad (58ms)
+			ProcessInitializeOnLoadAttributes (45ms)
+			ProcessInitializeOnLoadMethodAttributes (46ms)
 			AfterProcessingInitializeOnLoad (3ms)
 		AwakeInstancesAfterBackupRestoration (6ms)
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
 Curl error 3: URL rejected: Malformed input to a URL function
-Unloading 366 unused Assets / (60.5 KB). Loaded Objects now: 1136.
-Memory consumption went from 172.2 MB to 172.1 MB.
-Total: 2.775600 ms (FindLiveObjects: 0.065000 ms CreateObjectMapping: 0.025200 ms MarkObjects: 2.563200 ms  DeleteObjects: 0.120600 ms)
+Unloading 366 unused Assets / (57.5 KB). Loaded Objects now: 1136.
+Memory consumption went from 172.1 MB to 172.1 MB.
+Total: 2.824500 ms (FindLiveObjects: 0.057000 ms CreateObjectMapping: 0.020900 ms MarkObjects: 2.625500 ms  DeleteObjects: 0.119900 ms)
 
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 0 unused Assets / (0 B). Loaded Objects now: 1136.
-Memory consumption went from 171.8 MB to 171.8 MB.
-Total: 2.370900 ms (FindLiveObjects: 0.042300 ms CreateObjectMapping: 0.010100 ms MarkObjects: 2.315900 ms  DeleteObjects: 0.001900 ms)
+Memory consumption went from 171.7 MB to 171.7 MB.
+Total: 2.572800 ms (FindLiveObjects: 0.044400 ms CreateObjectMapping: 0.011100 ms MarkObjects: 2.514600 ms  DeleteObjects: 0.002200 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-02T08:39:27.1806024Z
-  Time since last request: 200328.51731230001315 seconds.
+  Time of request: 2026-12-02T11:14:29.8423675Z
+  Time since last request: 148.57568119999999 seconds.
+  importAddress: GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 898fb2d49f223354dbde173d7b37f232' -> (Import Result ID: '477401939181539bfbe4a8aeb367a52e') in 0.114 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69557d44ad2d14cd719594034937c4a4 DependenciesID=99056fc1e0587a07b11a37cbebb7a63d StaticDependenciesID=5f9c0236d793dca3102fde8f952703cc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-02T11:14:29.9578763Z
+  Time since last request: 0.0000774 seconds.
+  importAddress: GUID: 00ba6e59a4c953f4c83bfb80c292f3f3 - Path: Assets/_Recovery/0.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 00ba6e59a4c953f4c83bfb80c292f3f3 - Path: Assets/_Recovery/0.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 00ba6e59a4c953f4c83bfb80c292f3f3' -> (Import Result ID: '36f5449cda31798e12d68a1ede05605b') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=09d001114d634ab2307266d02bc493d9 DependenciesID=7f6000ad0b42bdaca56c140f57719aba StaticDependenciesID=aa83affd587bdd9916eefdac66614efa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-02T11:14:29.9617022Z
+  Time since last request: 0.0003016 seconds.
   importAddress: GUID: 09bf6b2821e4d7148b85d17e3809c85c - Path: Assets/Scenes/Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
 Importing 'GUID: 09bf6b2821e4d7148b85d17e3809c85c - Path: Assets/Scenes/Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 09bf6b2821e4d7148b85d17e3809c85c' -> (Import Result ID: '3167a1e4f037d6bb2a85bdcaa10cc273') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89b0d545ed553fe3e292d99abb775251 DependenciesID=233b757da6409796ea48f0d2262131c6 StaticDependenciesID=77ea686fff603d25f36ee6e16503100f 
+Imported 'GUID: 09bf6b2821e4d7148b85d17e3809c85c' -> (Import Result ID: '77ce63c0513c06b063954143c3336ed9') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f5e0a414252412e578c8e40c07af7a2 DependenciesID=a5ed8f4f0589f5661caf9a922c2a6348 StaticDependenciesID=e4f7cc759c3ea826cf6e1ba02b9e57b8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-02T11:14:29.9645747Z
+  Time since last request: 0.0002286 seconds.
+  importAddress: GUID: 843b3c6188619fb4caa83d43c47b2a14 - Path: Assets/_Recovery - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 843b3c6188619fb4caa83d43c47b2a14 - Path: Assets/_Recovery - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 843b3c6188619fb4caa83d43c47b2a14' -> (Import Result ID: '2c363f2fac3aa28bfbad4855dd56c0f7') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=506eaeadfcacce28ae8d192abfb36e0c DependenciesID=a117cdd064818974b94f9cbf800ddc50 StaticDependenciesID=df557ca0558f3a6f16ce8d59d513bda8 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.264 seconds
-Domain Reload Profiling: 490ms
-	BeginReloadAssembly (121ms)
-		DisableScriptedObjects (8ms)
-		CreateAndSetChildDomain (16ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (23ms)
-	LoadAllAssembliesAndSetupDomain (65ms)
-		LoadAssemblies (61ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (265ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (47ms)
-			ProcessInitializeOnLoadMethodAttributes (49ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (25.0 KB). Loaded Objects now: 1138.
-Memory consumption went from 173.4 MB to 173.4 MB.
-Total: 2.474400 ms (FindLiveObjects: 0.057700 ms CreateObjectMapping: 0.021000 ms MarkObjects: 2.327900 ms  DeleteObjects: 0.067100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.268 seconds
-Domain Reload Profiling: 503ms
-	BeginReloadAssembly (127ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (18ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (26ms)
-	LoadAllAssembliesAndSetupDomain (64ms)
-		LoadAssemblies (64ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (269ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (58ms)
-			ProcessInitializeOnLoadAttributes (50ms)
-			ProcessInitializeOnLoadMethodAttributes (52ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (15.5 KB). Loaded Objects now: 1138.
-Memory consumption went from 174.4 MB to 174.4 MB.
-Total: 2.544900 ms (FindLiveObjects: 0.063800 ms CreateObjectMapping: 0.020900 ms MarkObjects: 2.388000 ms  DeleteObjects: 0.071600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.266 seconds
-Domain Reload Profiling: 498ms
-	BeginReloadAssembly (126ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (18ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (63ms)
-		LoadAssemblies (64ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (267ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (48ms)
-			ProcessInitializeOnLoadMethodAttributes (50ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (22.0 KB). Loaded Objects now: 1138.
-Memory consumption went from 177.0 MB to 177.0 MB.
-Total: 2.508500 ms (FindLiveObjects: 0.058400 ms CreateObjectMapping: 0.021600 ms MarkObjects: 2.357600 ms  DeleteObjects: 0.070300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.269 seconds
-Domain Reload Profiling: 503ms
-	BeginReloadAssembly (125ms)
-		DisableScriptedObjects (8ms)
-		CreateAndSetChildDomain (18ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (66ms)
-		LoadAssemblies (63ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (270ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (51ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (29.9 KB). Loaded Objects now: 1138.
-Memory consumption went from 180.2 MB to 180.2 MB.
-Total: 2.572600 ms (FindLiveObjects: 0.059000 ms CreateObjectMapping: 0.020800 ms MarkObjects: 2.413800 ms  DeleteObjects: 0.078200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 0 unused Assets / (0 B). Loaded Objects now: 1138.
-Memory consumption went from 181.1 MB to 181.1 MB.
-Total: 2.543900 ms (FindLiveObjects: 0.044700 ms CreateObjectMapping: 0.010200 ms MarkObjects: 2.486300 ms  DeleteObjects: 0.002100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.272 seconds
-Domain Reload Profiling: 501ms
+- Finished resetting the current domain, in  0.270 seconds
+Domain Reload Profiling: 494ms
 	BeginReloadAssembly (122ms)
 		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (16ms)
+		CreateAndSetChildDomain (17ms)
 	RebuildCommonClasses (6ms)
 	RebuildNativeTypeToScriptingClass (10ms)
 	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (66ms)
-		LoadAssemblies (62ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (273ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (50ms)
-			ProcessInitializeOnLoadMethodAttributes (52ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (36.2 KB). Loaded Objects now: 1138.
-Memory consumption went from 184.0 MB to 184.0 MB.
-Total: 2.636600 ms (FindLiveObjects: 0.054300 ms CreateObjectMapping: 0.021000 ms MarkObjects: 2.447100 ms  DeleteObjects: 0.113600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 0 unused Assets / (0 B). Loaded Objects now: 1138.
-Memory consumption went from 184.9 MB to 184.9 MB.
-Total: 2.666100 ms (FindLiveObjects: 0.042300 ms CreateObjectMapping: 0.010100 ms MarkObjects: 2.611100 ms  DeleteObjects: 0.002200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.274 seconds
-Domain Reload Profiling: 508ms
-	BeginReloadAssembly (125ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (18ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (27ms)
-	LoadAllAssembliesAndSetupDomain (65ms)
+	LoadAllAssembliesAndSetupDomain (59ms)
 		LoadAssemblies (63ms)
 		AnalyzeDomain (5ms)
 			TypeCache.Refresh (3ms)
-	FinalizeReload (275ms)
+	FinalizeReload (271ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (51ms)
-			AfterProcessingInitializeOnLoad (4ms)
+			BeforeProcessingInitializeOnLoad (58ms)
+			ProcessInitializeOnLoadAttributes (47ms)
+			ProcessInitializeOnLoadMethodAttributes (47ms)
+			AfterProcessingInitializeOnLoad (3ms)
 		AwakeInstancesAfterBackupRestoration (6ms)
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (33.2 KB). Loaded Objects now: 1138.
-Memory consumption went from 187.6 MB to 187.6 MB.
-Total: 2.844600 ms (FindLiveObjects: 0.062100 ms CreateObjectMapping: 0.024800 ms MarkObjects: 2.682300 ms  DeleteObjects: 0.074700 ms)
+Unloading 365 unused Assets / (26.6 KB). Loaded Objects now: 1138.
+Memory consumption went from 172.5 MB to 172.5 MB.
+Total: 2.489900 ms (FindLiveObjects: 0.058100 ms CreateObjectMapping: 0.022800 ms MarkObjects: 2.335500 ms  DeleteObjects: 0.072800 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.274 seconds
-Domain Reload Profiling: 835ms
-	BeginReloadAssembly (307ms)
-		DisableScriptedObjects (179ms)
-		CreateAndSetChildDomain (18ms)
+- Finished resetting the current domain, in  0.263 seconds
+Domain Reload Profiling: 492ms
+	BeginReloadAssembly (123ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (17ms)
 	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (150ms)
-	initialDomainReloadingComplete (29ms)
-	LoadAllAssembliesAndSetupDomain (68ms)
-		LoadAssemblies (68ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (276ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (64ms)
+		LoadAssemblies (63ms)
+		AnalyzeDomain (7ms)
+			TypeCache.Refresh (4ms)
+	FinalizeReload (264ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (61ms)
-			ProcessInitializeOnLoadAttributes (51ms)
+			BeforeProcessingInitializeOnLoad (59ms)
+			ProcessInitializeOnLoadAttributes (49ms)
 			ProcessInitializeOnLoadMethodAttributes (48ms)
 			AfterProcessingInitializeOnLoad (3ms)
 		AwakeInstancesAfterBackupRestoration (6ms)
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (23.0 KB). Loaded Objects now: 1138.
-Memory consumption went from 190.4 MB to 190.4 MB.
-Total: 2.565700 ms (FindLiveObjects: 0.059400 ms CreateObjectMapping: 0.022400 ms MarkObjects: 2.401400 ms  DeleteObjects: 0.081500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.275 seconds
-Domain Reload Profiling: 509ms
-	BeginReloadAssembly (126ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (18ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (65ms)
-		LoadAssemblies (64ms)
-		AnalyzeDomain (7ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (276ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (63ms)
-			ProcessInitializeOnLoadAttributes (51ms)
-			ProcessInitializeOnLoadMethodAttributes (50ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (7ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (28.9 KB). Loaded Objects now: 1138.
-Memory consumption went from 192.9 MB to 192.8 MB.
-Total: 2.498700 ms (FindLiveObjects: 0.056800 ms CreateObjectMapping: 0.019900 ms MarkObjects: 2.353400 ms  DeleteObjects: 0.067900 ms)
+Unloading 364 unused Assets / (27.3 KB). Loaded Objects now: 1138.
+Memory consumption went from 174.2 MB to 174.2 MB.
+Total: 2.636200 ms (FindLiveObjects: 0.057500 ms CreateObjectMapping: 0.019800 ms MarkObjects: 2.480400 ms  DeleteObjects: 0.078000 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
@@ -534,301 +328,31 @@ Native extension for WindowsStandalone target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.269 seconds
-Domain Reload Profiling: 501ms
-	BeginReloadAssembly (130ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (23ms)
-	LoadAllAssembliesAndSetupDomain (61ms)
-		LoadAssemblies (65ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (270ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (49ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (5ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (17.9 KB). Loaded Objects now: 1138.
-Memory consumption went from 195.3 MB to 195.3 MB.
-Total: 2.505700 ms (FindLiveObjects: 0.059700 ms CreateObjectMapping: 0.024000 ms MarkObjects: 2.359700 ms  DeleteObjects: 0.061600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:14:50.8910368Z
-  Time since last request: 2123.66555849999986 seconds.
-  importAddress: GUID: 39f9fe4e2e819b54e9c4c215fe4f1aa5 - Path: Assets/Scripts/Prototype - Importer: PreviewImporter
-Importing 'GUID: 39f9fe4e2e819b54e9c4c215fe4f1aa5 - Path: Assets/Scripts/Prototype - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 39f9fe4e2e819b54e9c4c215fe4f1aa5' -> (Import Result ID: '38a6cb6dda5da34d642d6e4537a1d884') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f44105803c9675d31e0083a77558e0ac DependenciesID=9f696441a008988f1009de9761bf3239 StaticDependenciesID=ac01e791820427edd6c194c5c967bd5d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:14:51.8579499Z
-  Time since last request: 0.9612206 seconds.
-  importAddress: GUID: 87f4df18971add842ab00ee23b0e29ae - Path: Assets/Scripts/Prototype/PrototypeEvents.cs - Importer: PreviewImporter
-Importing 'GUID: 87f4df18971add842ab00ee23b0e29ae - Path: Assets/Scripts/Prototype/PrototypeEvents.cs - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 87f4df18971add842ab00ee23b0e29ae' -> (Import Result ID: '6fb6ebcc5c0760ce9c2e43b5d77d1268') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=42bdc4706ca83d6b8963245fe734c453 DependenciesID=ca9f3c9d19d88d7acc1f16d3d6232af2 StaticDependenciesID=bcf8eb53b917365fbf8f832954ae3496 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.267 seconds
-Domain Reload Profiling: 511ms
-	BeginReloadAssembly (134ms)
-		DisableScriptedObjects (9ms)
-		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (26ms)
-	LoadAllAssembliesAndSetupDomain (67ms)
-		LoadAssemblies (66ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (268ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (47ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (7ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (15.5 KB). Loaded Objects now: 1138.
-Memory consumption went from 187.3 MB to 187.3 MB.
-Total: 2.549200 ms (FindLiveObjects: 0.062000 ms CreateObjectMapping: 0.022900 ms MarkObjects: 2.390700 ms  DeleteObjects: 0.073000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.278 seconds
-Domain Reload Profiling: 833ms
-	BeginReloadAssembly (310ms)
+- Finished resetting the current domain, in  0.251 seconds
+Domain Reload Profiling: 760ms
+	BeginReloadAssembly (319ms)
 		DisableScriptedObjects (182ms)
-		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (139ms)
+		CreateAndSetChildDomain (17ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (92ms)
 	initialDomainReloadingComplete (26ms)
-	LoadAllAssembliesAndSetupDomain (72ms)
-		LoadAssemblies (69ms)
-		AnalyzeDomain (13ms)
-			TypeCache.Refresh (5ms)
-			BuildScriptInfoCaches (6ms)
-	FinalizeReload (279ms)
+	LoadAllAssembliesAndSetupDomain (62ms)
+		LoadAssemblies (79ms)
+		AnalyzeDomain (5ms)
+			TypeCache.Refresh (3ms)
+	FinalizeReload (252ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (64ms)
-			ProcessInitializeOnLoadAttributes (51ms)
-			ProcessInitializeOnLoadMethodAttributes (47ms)
+			BeforeProcessingInitializeOnLoad (59ms)
+			ProcessInitializeOnLoadAttributes (45ms)
+			ProcessInitializeOnLoadMethodAttributes (42ms)
 			AfterProcessingInitializeOnLoad (3ms)
 		AwakeInstancesAfterBackupRestoration (5ms)
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (25.2 KB). Loaded Objects now: 1138.
-Memory consumption went from 190.1 MB to 190.1 MB.
-Total: 2.745600 ms (FindLiveObjects: 0.058700 ms CreateObjectMapping: 0.025800 ms MarkObjects: 2.579400 ms  DeleteObjects: 0.081100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.279 seconds
-Domain Reload Profiling: 825ms
-	BeginReloadAssembly (272ms)
-		DisableScriptedObjects (148ms)
-		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (172ms)
-	initialDomainReloadingComplete (29ms)
-	LoadAllAssembliesAndSetupDomain (65ms)
-		LoadAssemblies (65ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (280ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (61ms)
-			ProcessInitializeOnLoadAttributes (50ms)
-			ProcessInitializeOnLoadMethodAttributes (49ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 364 unused Assets / (15.5 KB). Loaded Objects now: 1138.
-Memory consumption went from 192.3 MB to 192.3 MB.
-Total: 2.754900 ms (FindLiveObjects: 0.064500 ms CreateObjectMapping: 0.024300 ms MarkObjects: 2.604400 ms  DeleteObjects: 0.061000 ms)
+Memory consumption went from 177.6 MB to 177.6 MB.
+Total: 3.032600 ms (FindLiveObjects: 0.054100 ms CreateObjectMapping: 0.023600 ms MarkObjects: 2.870200 ms  DeleteObjects: 0.083600 ms)
 
 Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.289 seconds
-Domain Reload Profiling: 527ms
-	BeginReloadAssembly (129ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (18ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (27ms)
-	LoadAllAssembliesAndSetupDomain (66ms)
-		LoadAssemblies (66ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (290ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (56ms)
-			ProcessInitializeOnLoadMethodAttributes (57ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (25.9 KB). Loaded Objects now: 1138.
-Memory consumption went from 194.7 MB to 194.7 MB.
-Total: 2.729600 ms (FindLiveObjects: 0.059900 ms CreateObjectMapping: 0.021800 ms MarkObjects: 2.571700 ms  DeleteObjects: 0.075700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:25:23.9353016Z
-  Time since last request: 632.08032390000005 seconds.
-  importAddress: GUID: 24a86a0bf7f1d1e43ae436511ae1515e - Path: Assets/Characters - Importer: PreviewImporter
-Importing 'GUID: 24a86a0bf7f1d1e43ae436511ae1515e - Path: Assets/Characters - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 24a86a0bf7f1d1e43ae436511ae1515e' -> (Import Result ID: '70db255e128f62f304ed718ad5a292bc') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c39c3481a2fd8c9b1a4ae70b100cca73 DependenciesID=8cf7c81550d32f81170df8855a35db33 StaticDependenciesID=c547cc19d3edc81e6d39e554f988b128 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:25:25.17758Z
-  Time since last request: 1.2396918 seconds.
-  importAddress: GUID: a7be800086912cf4aa7f65098c396a96 - Path: Assets/Scripts/Scene01/Scene01Events.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a7be800086912cf4aa7f65098c396a96 - Path: Assets/Scripts/Scene01/Scene01Events.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a7be800086912cf4aa7f65098c396a96' -> (Import Result ID: 'eb910e390b57763b1dd72eecabca09c1') in 0.055 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f2f35c41823030dc8bf0208c3384ae6 DependenciesID=f6bf7e37bf0d1378633453e276ab0f85 StaticDependenciesID=2fa97a379d0a09d7bf2654227c081558 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 1 unused Assets / (0 B). Loaded Objects now: 1138.
-Memory consumption went from 193.8 MB to 193.8 MB.
-Total: 3.388100 ms (FindLiveObjects: 0.047500 ms CreateObjectMapping: 0.015500 ms MarkObjects: 3.295100 ms  DeleteObjects: 0.029300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:25:42.679811Z
-  Time since last request: 17.4471539 seconds.
-  importAddress: GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: PreviewImporter
-Importing 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a' -> (Import Result ID: '25659cefc894ab5640295b60d95c334c') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f1c575d48fa73d782896fba297c5325 DependenciesID=1f28441963669bf80a983dffcb455098 StaticDependenciesID=e5e16eff5194775475d205263ee1a614 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:25:43.6523122Z
-  Time since last request: 0.9385696 seconds.
-  importAddress: GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a' -> (Import Result ID: '23283a68ab30fa571fe767ddccbb9f0d') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b9c690992975df03a8227c6bf509cc17 DependenciesID=27b3a5854e1b9c7c0b101411e1d8e09c StaticDependenciesID=6ac09328df62466a9340b808265d2f2b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:26:40.6131738Z
-  Time since last request: 56.9310989 seconds.
-  importAddress: GUID: e888c1937224e3441b23336676f8d92a - Path: Assets/Characters/Picture1.asset - Importer: PreviewImporter
-Importing 'GUID: e888c1937224e3441b23336676f8d92a - Path: Assets/Characters/Picture1.asset - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: e888c1937224e3441b23336676f8d92a' -> (Import Result ID: 'f3a86e531c491974f5d12f951ca8f075') in 0.064 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=687329fcb4cf384bb2fd11b4b24dfac7 DependenciesID=ccdd94d2267e16e8eaa5e83172c5c740 StaticDependenciesID=e89aedfd013d1e4f1936970d7f2f7070 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:26:41.6130854Z
-  Time since last request: 0.9339627 seconds.
-  importAddress: GUID: e888c1937224e3441b23336676f8d92a - Path: Assets/Characters/Picture1.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e888c1937224e3441b23336676f8d92a - Path: Assets/Characters/Picture1.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e888c1937224e3441b23336676f8d92a' -> (Import Result ID: 'bd7e5c3af7ab6f5f45c9f42c24b6c394') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88f4a20140e032fba6edc67fc302427d DependenciesID=8170e92eaeacdb28b6c4ce252344f6ff StaticDependenciesID=b3586e521fb1f90e62a89875d3a119b9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 0 unused Assets / (0 B). Loaded Objects now: 1181.
-Memory consumption went from 197.0 MB to 197.0 MB.
-Total: 3.345800 ms (FindLiveObjects: 0.062500 ms CreateObjectMapping: 0.013800 ms MarkObjects: 3.264700 ms  DeleteObjects: 0.004300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:27:39.7163207Z
-  Time since last request: 58.0845477 seconds.
-  importAddress: GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: PreviewImporter
-Importing 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a' -> (Import Result ID: '6d0e9c765953b26c02b7d12277868776') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4f114b7bc8c707ce71fdc4e9546a2770 DependenciesID=5d2c69941142c9ab37d3c4ac4f614f29 StaticDependenciesID=cc7d5c12a41f6d13a50502c1a1e46ade 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:27:40.7010831Z
-  Time since last request: 0.975465 seconds.
-  importAddress: GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a' -> (Import Result ID: 'f11e6214d441bbddc060654eb508052d') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a04260ec733568f4f571329c987e2b8d DependenciesID=a95da8bf7b8692f08c8ab400851f1351 StaticDependenciesID=df95bdf83541bf0c5a28d3c27732eb02 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:28:05.4750688Z
-  Time since last request: 24.7645238 seconds.
-  importAddress: GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: PreviewImporter
-Importing 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a' -> (Import Result ID: '97375bfc8c94bbc7116759a01dcb2a3d') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3c8d8ea87a49df672ebf0bec5709cfee DependenciesID=7bc008b0cb2e3465ab61cc41faebfbe9 StaticDependenciesID=f0aded67960a53a53132329b6c77a0b5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:28:06.465269Z
-  Time since last request: 0.9669601 seconds.
-  importAddress: GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a - Path: Assets/Characters/Picture1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d862cd8c3c10f1748b3e165b8f0b7e9a' -> (Import Result ID: '6dc73dc7a945dcc2b6f0212524e0c4c0') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=be2cb0a41dab72eeefe74be60e4aabf9 DependenciesID=04ca05fccbe1b4f5c5bbaa4afe751555 StaticDependenciesID=18ab1b4e2625eabe750cba3c4300e54e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
@@ -841,836 +365,33 @@ Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
 - Finished resetting the current domain, in  0.273 seconds
-Domain Reload Profiling: 515ms
-	BeginReloadAssembly (131ms)
-		DisableScriptedObjects (6ms)
-		CreateAndSetChildDomain (21ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (27ms)
-	LoadAllAssembliesAndSetupDomain (66ms)
-		LoadAssemblies (65ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (275ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (52ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (28.0 KB). Loaded Objects now: 1182.
-Memory consumption went from 197.7 MB to 197.7 MB.
-Total: 2.676800 ms (FindLiveObjects: 0.069000 ms CreateObjectMapping: 0.023400 ms MarkObjects: 2.506800 ms  DeleteObjects: 0.076800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.277 seconds
-Domain Reload Profiling: 504ms
-	BeginReloadAssembly (122ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (23ms)
-	LoadAllAssembliesAndSetupDomain (64ms)
-		LoadAssemblies (61ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (278ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (52ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (36.1 KB). Loaded Objects now: 1182.
-Memory consumption went from 198.6 MB to 198.6 MB.
-Total: 2.598900 ms (FindLiveObjects: 0.075900 ms CreateObjectMapping: 0.023300 ms MarkObjects: 2.420500 ms  DeleteObjects: 0.078500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.268 seconds
-Domain Reload Profiling: 495ms
-	BeginReloadAssembly (123ms)
-		DisableScriptedObjects (6ms)
-		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (24ms)
-	LoadAllAssembliesAndSetupDomain (64ms)
-		LoadAssemblies (60ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (269ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (58ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (50ms)
-			AfterProcessingInitializeOnLoad (4ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (24.2 KB). Loaded Objects now: 1182.
-Memory consumption went from 200.0 MB to 200.0 MB.
-Total: 2.557900 ms (FindLiveObjects: 0.062800 ms CreateObjectMapping: 0.023000 ms MarkObjects: 2.403000 ms  DeleteObjects: 0.068500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 0 unused Assets / (0 B). Loaded Objects now: 1182.
-Memory consumption went from 200.9 MB to 200.9 MB.
-Total: 2.821400 ms (FindLiveObjects: 0.048200 ms CreateObjectMapping: 0.011700 ms MarkObjects: 2.758600 ms  DeleteObjects: 0.002300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:30:15.301687Z
-  Time since last request: 128.8253392 seconds.
-  importAddress: GUID: 6881892c270a17d45b0676392acdc788 - Path: Assets/Backgrounds - Importer: PreviewImporter
-Importing 'GUID: 6881892c270a17d45b0676392acdc788 - Path: Assets/Backgrounds - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 6881892c270a17d45b0676392acdc788' -> (Import Result ID: 'bae33f0729cda3428edf677b8a0e9b55') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=30c0d1c8011eca766c105643cf30656f DependenciesID=83a15cd5be757c9fc83ca3aa8d5be978 StaticDependenciesID=52e6f911f0e16ddd4a0a625ad6f8a75e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:30:16.2982322Z
-  Time since last request: 0.9936125 seconds.
-  importAddress: GUID: 6881892c270a17d45b0676392acdc788 - Path: Assets/Backgrounds - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 6881892c270a17d45b0676392acdc788 - Path: Assets/Backgrounds - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 6881892c270a17d45b0676392acdc788' -> (Import Result ID: '952f0bbb88026e46b2cc1860e4ae08a0') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4bf8f013a5131174b80c88f104443680 DependenciesID=e45c8e08b6e9d7521a513ed8761aa0a3 StaticDependenciesID=2e91d0ad93bf1be8d029b8ad30e237a9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:31:29.0435975Z
-  Time since last request: 72.71089910000001 seconds.
-  importAddress: GUID: 7d16d27909b44bb4aa5a64da6774da8d - Path: Assets/Backgrounds/IMG_2913.png - Importer: PreviewImporter
-Importing 'GUID: 7d16d27909b44bb4aa5a64da6774da8d - Path: Assets/Backgrounds/IMG_2913.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 7d16d27909b44bb4aa5a64da6774da8d' -> (Import Result ID: 'a82ad775e884a0fba98156d1b49f3c4e') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=71757ae30204b748e9fa62d4e421d3d2 DependenciesID=4455d4d744d9fdd195eb761d3208160c StaticDependenciesID=50a7a759b3a3aa58f2aa812f11cf73d4 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:31:30.0156779Z
-  Time since last request: 0.941776 seconds.
-  importAddress: GUID: 7d16d27909b44bb4aa5a64da6774da8d - Path: Assets/Backgrounds/IMG_2913.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 7d16d27909b44bb4aa5a64da6774da8d - Path: Assets/Backgrounds/IMG_2913.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 7d16d27909b44bb4aa5a64da6774da8d' -> (Import Result ID: '40a2d70816a8e9c600d86f4bb357ddc3') in 0.046 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=13b6b85fd793be1d53f026eb6f3d02b7 DependenciesID=23b089d6b0d63d829892f6ec66c23753 StaticDependenciesID=970fe418f305ee25381da3eb6e4aa59c 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:32:40.2062514Z
-  Time since last request: 70.1448939 seconds.
-  importAddress: GUID: 7d16d27909b44bb4aa5a64da6774da8d - Path: Assets/Backgrounds/IMG_2913.png - Importer: PreviewImporter
-Importing 'GUID: 7d16d27909b44bb4aa5a64da6774da8d - Path: Assets/Backgrounds/IMG_2913.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 7d16d27909b44bb4aa5a64da6774da8d' -> (Import Result ID: '509e821559efa181379de53e0aba6b1e') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63e0268eb6e71b4f6dd6c4fd702345c9 DependenciesID=e3134e342b9353f671bfec8bdd78333b StaticDependenciesID=ad0bf97623b5a8e25641219534a54ae7 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:32:41.1962515Z
-  Time since last request: 0.9632571 seconds.
-  importAddress: GUID: 7d16d27909b44bb4aa5a64da6774da8d - Path: Assets/Backgrounds/IMG_2913.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 7d16d27909b44bb4aa5a64da6774da8d - Path: Assets/Backgrounds/IMG_2913.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 7d16d27909b44bb4aa5a64da6774da8d' -> (Import Result ID: '63f36b6cd1ebd513c975185aefa5ee39') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=060120b11691b639cfc672138d526cda DependenciesID=aa519f5cc7b59b31548bff15d8b0e0d6 StaticDependenciesID=83fa9c3803cc338e55ed7dadf611e85f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.279 seconds
-Domain Reload Profiling: 516ms
-	BeginReloadAssembly (131ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (22ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (24ms)
-	LoadAllAssembliesAndSetupDomain (65ms)
-		LoadAssemblies (63ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (280ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (52ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (7ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (30.2 KB). Loaded Objects now: 1185.
-Memory consumption went from 201.7 MB to 201.7 MB.
-Total: 2.509900 ms (FindLiveObjects: 0.065900 ms CreateObjectMapping: 0.025500 ms MarkObjects: 2.339700 ms  DeleteObjects: 0.078000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.267 seconds
-Domain Reload Profiling: 498ms
-	BeginReloadAssembly (127ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (21ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (24ms)
-	LoadAllAssembliesAndSetupDomain (62ms)
-		LoadAssemblies (63ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (268ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (51ms)
-			ProcessInitializeOnLoadMethodAttributes (47ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (28.0 KB). Loaded Objects now: 1185.
-Memory consumption went from 203.0 MB to 203.0 MB.
-Total: 2.480900 ms (FindLiveObjects: 0.059300 ms CreateObjectMapping: 0.021300 ms MarkObjects: 2.328000 ms  DeleteObjects: 0.071600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.275 seconds
-Domain Reload Profiling: 506ms
-	BeginReloadAssembly (125ms)
-		DisableScriptedObjects (6ms)
-		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (24ms)
-	LoadAllAssembliesAndSetupDomain (65ms)
-		LoadAssemblies (63ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (276ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (52ms)
-			ProcessInitializeOnLoadMethodAttributes (51ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (34.0 KB). Loaded Objects now: 1185.
-Memory consumption went from 204.6 MB to 204.6 MB.
-Total: 2.503600 ms (FindLiveObjects: 0.062700 ms CreateObjectMapping: 0.023400 ms MarkObjects: 2.343300 ms  DeleteObjects: 0.073600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.272 seconds
-Domain Reload Profiling: 507ms
-	BeginReloadAssembly (128ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (24ms)
-	LoadAllAssembliesAndSetupDomain (66ms)
-		LoadAssemblies (64ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (273ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (52ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (28.1 KB). Loaded Objects now: 1185.
-Memory consumption went from 206.9 MB to 206.9 MB.
-Total: 2.511800 ms (FindLiveObjects: 0.059100 ms CreateObjectMapping: 0.022500 ms MarkObjects: 2.357300 ms  DeleteObjects: 0.072200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.276 seconds
-Domain Reload Profiling: 511ms
-	BeginReloadAssembly (128ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (24ms)
-	LoadAllAssembliesAndSetupDomain (66ms)
-		LoadAssemblies (63ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (278ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (51ms)
-			ProcessInitializeOnLoadMethodAttributes (51ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (23.1 KB). Loaded Objects now: 1185.
-Memory consumption went from 209.1 MB to 209.1 MB.
-Total: 2.648100 ms (FindLiveObjects: 0.119200 ms CreateObjectMapping: 0.023100 ms MarkObjects: 2.434600 ms  DeleteObjects: 0.070700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.271 seconds
-Domain Reload Profiling: 507ms
-	BeginReloadAssembly (128ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (65ms)
-		LoadAssemblies (64ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (272ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (50ms)
-			ProcessInitializeOnLoadMethodAttributes (50ms)
-			AfterProcessingInitializeOnLoad (4ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (46.2 KB). Loaded Objects now: 1185.
-Memory consumption went from 211.7 MB to 211.6 MB.
-Total: 2.594200 ms (FindLiveObjects: 0.058800 ms CreateObjectMapping: 0.021500 ms MarkObjects: 2.431000 ms  DeleteObjects: 0.082100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.275 seconds
-Domain Reload Profiling: 509ms
-	BeginReloadAssembly (128ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (64ms)
-		LoadAssemblies (64ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (276ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (51ms)
-			ProcessInitializeOnLoadMethodAttributes (53ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (25.9 KB). Loaded Objects now: 1185.
-Memory consumption went from 213.9 MB to 213.8 MB.
-Total: 2.791800 ms (FindLiveObjects: 0.080400 ms CreateObjectMapping: 0.022000 ms MarkObjects: 2.616300 ms  DeleteObjects: 0.072600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.277 seconds
-Domain Reload Profiling: 856ms
-	BeginReloadAssembly (331ms)
-		DisableScriptedObjects (208ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (150ms)
-	initialDomainReloadingComplete (26ms)
-	LoadAllAssembliesAndSetupDomain (65ms)
-		LoadAssemblies (64ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (278ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (62ms)
-			ProcessInitializeOnLoadAttributes (52ms)
-			ProcessInitializeOnLoadMethodAttributes (50ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (26.9 KB). Loaded Objects now: 1185.
-Memory consumption went from 216.2 MB to 216.1 MB.
-Total: 2.694300 ms (FindLiveObjects: 0.065800 ms CreateObjectMapping: 0.024100 ms MarkObjects: 2.526400 ms  DeleteObjects: 0.077300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.270 seconds
-Domain Reload Profiling: 523ms
-	BeginReloadAssembly (148ms)
-		DisableScriptedObjects (31ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (62ms)
-		LoadAssemblies (61ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (272ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (48ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (19.0 KB). Loaded Objects now: 1185.
-Memory consumption went from 218.3 MB to 218.3 MB.
-Total: 2.833100 ms (FindLiveObjects: 0.057300 ms CreateObjectMapping: 0.022900 ms MarkObjects: 2.677200 ms  DeleteObjects: 0.075100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 0 unused Assets / (0 B). Loaded Objects now: 1185.
-Memory consumption went from 219.1 MB to 219.1 MB.
-Total: 2.579900 ms (FindLiveObjects: 0.050000 ms CreateObjectMapping: 0.010800 ms MarkObjects: 2.516200 ms  DeleteObjects: 0.002200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.275 seconds
-Domain Reload Profiling: 518ms
-	BeginReloadAssembly (131ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (27ms)
-	LoadAllAssembliesAndSetupDomain (68ms)
-		LoadAssemblies (64ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (276ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (50ms)
-			ProcessInitializeOnLoadMethodAttributes (51ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (7ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (28.9 KB). Loaded Objects now: 1185.
-Memory consumption went from 221.3 MB to 221.3 MB.
-Total: 2.862900 ms (FindLiveObjects: 0.062800 ms CreateObjectMapping: 0.021900 ms MarkObjects: 2.707200 ms  DeleteObjects: 0.070400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.274 seconds
-Domain Reload Profiling: 515ms
-	BeginReloadAssembly (135ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (21ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (23ms)
-	LoadAllAssembliesAndSetupDomain (66ms)
-		LoadAssemblies (68ms)
-		AnalyzeDomain (5ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (275ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (61ms)
-			ProcessInitializeOnLoadAttributes (52ms)
-			ProcessInitializeOnLoadMethodAttributes (50ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (22.0 KB). Loaded Objects now: 1185.
-Memory consumption went from 223.5 MB to 223.5 MB.
-Total: 2.509200 ms (FindLiveObjects: 0.065200 ms CreateObjectMapping: 0.023800 ms MarkObjects: 2.348100 ms  DeleteObjects: 0.071200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 0 unused Assets / (0 B). Loaded Objects now: 1185.
-Memory consumption went from 224.4 MB to 224.4 MB.
-Total: 3.875700 ms (FindLiveObjects: 0.082200 ms CreateObjectMapping: 0.015600 ms MarkObjects: 3.772800 ms  DeleteObjects: 0.003900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:55:25.1817794Z
-  Time since last request: 1363.9822686 seconds.
-  importAddress: GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: PreviewImporter
-Importing 'GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 898fb2d49f223354dbde173d7b37f232' -> (Import Result ID: 'bcc46b52820f3ac48728cb4d381560cc') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8d805f1744a989a48c01872ad21ef97 DependenciesID=b212c071257df524b1fd70af62040b73 StaticDependenciesID=eaf7c059b88b0c95ebfd98045f16625c 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 19
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:55:43.0551392Z
-  Time since last request: 17.8338008 seconds.
-  importAddress: GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: PreviewImporter
-Importing 'GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 898fb2d49f223354dbde173d7b37f232' -> (Import Result ID: '7419164600f6c7e80ad5586cec34ab2b') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8d805f1744a989a48c01872ad21ef97 DependenciesID=e95784b52617f16079f734a71aa89fb4 StaticDependenciesID=a901c0fafd0520a38f0e580e7fee62f8 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 19
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.277 seconds
-Domain Reload Profiling: 822ms
-	BeginReloadAssembly (310ms)
+Domain Reload Profiling: 839ms
+	BeginReloadAssembly (304ms)
 		DisableScriptedObjects (183ms)
-		CreateAndSetChildDomain (21ms)
+		CreateAndSetChildDomain (18ms)
 	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (132ms)
-	initialDomainReloadingComplete (26ms)
-	LoadAllAssembliesAndSetupDomain (69ms)
-		LoadAssemblies (68ms)
+	RebuildNativeTypeToScriptingClass (160ms)
+	initialDomainReloadingComplete (29ms)
+	LoadAllAssembliesAndSetupDomain (67ms)
+		LoadAssemblies (63ms)
 		AnalyzeDomain (6ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (278ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (63ms)
-			ProcessInitializeOnLoadAttributes (50ms)
-			ProcessInitializeOnLoadMethodAttributes (50ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 365 unused Assets / (32.0 KB). Loaded Objects now: 1185.
-Memory consumption went from 216.0 MB to 216.0 MB.
-Total: 2.806600 ms (FindLiveObjects: 0.065300 ms CreateObjectMapping: 0.023100 ms MarkObjects: 2.625500 ms  DeleteObjects: 0.091800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 0 unused Assets / (0 B). Loaded Objects now: 1185.
-Memory consumption went from 216.9 MB to 216.9 MB.
-Total: 2.589200 ms (FindLiveObjects: 0.052600 ms CreateObjectMapping: 0.013100 ms MarkObjects: 2.520700 ms  DeleteObjects: 0.002300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:57:11.6166597Z
-  Time since last request: 88.5519876 seconds.
-  importAddress: GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: PreviewImporter
-Importing 'GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 898fb2d49f223354dbde173d7b37f232' -> (Import Result ID: '04c9091191b120a3bac74a64bb2ba7cb') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8d805f1744a989a48c01872ad21ef97 DependenciesID=f50c60caf984d1ccff620bb99bf20697 StaticDependenciesID=ef55a861fc4e9b011a75d9f2cffcf964 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 19
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:57:13.2171208Z
-  Time since last request: 1.561939 seconds.
-  importAddress: GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: PreviewImporter
-Importing 'GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 898fb2d49f223354dbde173d7b37f232' -> (Import Result ID: 'b7e7d27ba087cce28a6a68df87dcf9ea') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8d805f1744a989a48c01872ad21ef97 DependenciesID=a4327bfab3bf45ea209523ade5790527 StaticDependenciesID=10414b4e9d8d30c9c60ed25a1d7ca851 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 19
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-02T09:57:18.2786709Z
-  Time since last request: 5.0522765 seconds.
-  importAddress: GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: PreviewImporter
-Importing 'GUID: 898fb2d49f223354dbde173d7b37f232 - Path: Assets/GameObjects/Button.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 898fb2d49f223354dbde173d7b37f232' -> (Import Result ID: '8257a495d92258c6571086b74dbc7e15') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8d805f1744a989a48c01872ad21ef97 DependenciesID=f730073a3a2a7e3f7c1a101ad8eae707 StaticDependenciesID=9c430833d7c1cc77f7f384b419536b00 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 19
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.280 seconds
-Domain Reload Profiling: 512ms
-	BeginReloadAssembly (124ms)
-		DisableScriptedObjects (6ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (65ms)
-		LoadAssemblies (62ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (281ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (50ms)
-			ProcessInitializeOnLoadMethodAttributes (51ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (7ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 365 unused Assets / (31.7 KB). Loaded Objects now: 1185.
-Memory consumption went from 217.7 MB to 217.7 MB.
-Total: 2.514900 ms (FindLiveObjects: 0.061300 ms CreateObjectMapping: 0.023200 ms MarkObjects: 2.356600 ms  DeleteObjects: 0.073300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.276 seconds
-Domain Reload Profiling: 514ms
-	BeginReloadAssembly (131ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (26ms)
-	LoadAllAssembliesAndSetupDomain (63ms)
-		LoadAssemblies (65ms)
-		AnalyzeDomain (5ms)
 			TypeCache.Refresh (3ms)
-	FinalizeReload (277ms)
+	FinalizeReload (274ms)
 		SetupLoadedEditorAssemblies (0ms)
 			BeforeProcessingInitializeOnLoad (61ms)
 			ProcessInitializeOnLoadAttributes (50ms)
 			ProcessInitializeOnLoadMethodAttributes (48ms)
-			AfterProcessingInitializeOnLoad (4ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (29.0 KB). Loaded Objects now: 1185.
-Memory consumption went from 219.2 MB to 219.2 MB.
-Total: 2.649700 ms (FindLiveObjects: 0.074800 ms CreateObjectMapping: 0.022300 ms MarkObjects: 2.481500 ms  DeleteObjects: 0.069500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.271 seconds
-Domain Reload Profiling: 505ms
-	BeginReloadAssembly (128ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (26ms)
-	LoadAllAssembliesAndSetupDomain (63ms)
-		LoadAssemblies (64ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (272ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (50ms)
-			ProcessInitializeOnLoadMethodAttributes (47ms)
 			AfterProcessingInitializeOnLoad (3ms)
 		AwakeInstancesAfterBackupRestoration (6ms)
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (31.2 KB). Loaded Objects now: 1185.
-Memory consumption went from 221.4 MB to 221.4 MB.
-Total: 2.738900 ms (FindLiveObjects: 0.055100 ms CreateObjectMapping: 0.022600 ms MarkObjects: 2.581200 ms  DeleteObjects: 0.079400 ms)
+Unloading 364 unused Assets / (15.6 KB). Loaded Objects now: 1138.
+Memory consumption went from 180.6 MB to 180.6 MB.
+Total: 2.605100 ms (FindLiveObjects: 0.052800 ms CreateObjectMapping: 0.020800 ms MarkObjects: 2.460600 ms  DeleteObjects: 0.070100 ms)
 
 Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
+Editor requested this worker to shutdown with reason: Editor is closing down
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
 AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.276 seconds
-Domain Reload Profiling: 527ms
-	BeginReloadAssembly (143ms)
-		DisableScriptedObjects (21ms)
-		CreateAndSetChildDomain (21ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (28ms)
-	LoadAllAssembliesAndSetupDomain (63ms)
-		LoadAssemblies (62ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (3ms)
-	FinalizeReload (277ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (50ms)
-			ProcessInitializeOnLoadMethodAttributes (50ms)
-			AfterProcessingInitializeOnLoad (4ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (17.5 KB). Loaded Objects now: 1185.
-Memory consumption went from 223.7 MB to 223.7 MB.
-Total: 2.626700 ms (FindLiveObjects: 0.062300 ms CreateObjectMapping: 0.025300 ms MarkObjects: 2.470300 ms  DeleteObjects: 0.068200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.270 seconds
-Domain Reload Profiling: 504ms
-	BeginReloadAssembly (128ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (64ms)
-		LoadAssemblies (63ms)
-		AnalyzeDomain (6ms)
-			TypeCache.Refresh (4ms)
-	FinalizeReload (271ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (59ms)
-			ProcessInitializeOnLoadAttributes (49ms)
-			ProcessInitializeOnLoadMethodAttributes (48ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 364 unused Assets / (30.8 KB). Loaded Objects now: 1185.
-Memory consumption went from 225.9 MB to 225.9 MB.
-Total: 2.514900 ms (FindLiveObjects: 0.062400 ms CreateObjectMapping: 0.022700 ms MarkObjects: 2.356400 ms  DeleteObjects: 0.072900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
