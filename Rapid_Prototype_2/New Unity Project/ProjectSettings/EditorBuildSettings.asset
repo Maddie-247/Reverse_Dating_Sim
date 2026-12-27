@@ -4,5 +4,8 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/FirstPerson.unity
+    guid: 858cd302e5b060e41b83a41f1d6cda72
   m_configObjects: {}
