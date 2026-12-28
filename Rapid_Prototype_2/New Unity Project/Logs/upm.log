@@ -1,147 +1,421 @@
-[2026-12-27T17:54:54.517Z][INFO] Command-line: 'C:\\Program Files\\Unity 6000.5.11f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 9548 --ipc-path Unity-Upm-9548 -l 2 --log-file 'C:\\Users\\user\\Documents\\GitHub\\Reverse_Dating_Sim\\Rapid_Prototype_2\\New Unity Project/Logs/upm.log'
-[2026-12-27T17:54:54.625Z][INFO] IPC server started (IPC path=Unity-Upm-9548).
-[2026-12-27T17:54:54.625Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-9548.
-[2026-12-27T17:54:58.783Z][INFO] project:list-packages <-- Request received
+[2026-12-27T22:42:30.479Z][INFO] Command-line: 'C:\\Program Files\\Unity 6000.5.11f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 10556 --ipc-path Unity-Upm-10556 -l 2 --log-file 'C:\\Users\\user\\Documents\\GitHub\\Reverse_Dating_Sim\\Rapid_Prototype_2\\New Unity Project/Logs/upm.log'
+[2026-12-27T22:42:30.608Z][INFO] IPC server started (IPC path=Unity-Upm-10556).
+[2026-12-27T22:42:30.609Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-10556.
+[2026-12-27T22:42:35.487Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T17:54:59.199Z][INFO] project:list-packages --> 200 (417 ms)
-[2026-12-27T17:54:59.278Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T22:42:35.899Z][INFO] project:list-packages --> 200 (411 ms)
+[2026-12-27T22:42:36.016Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T17:54:59.291Z][INFO] config:project:get-registries --> 200 (13 ms)
-[2026-12-27T17:55:00.331Z][INFO] project:list-packages <-- Request received
+[2026-12-27T22:42:36.032Z][INFO] config:project:get-registries --> 200 (15 ms)
+[2026-12-27T22:42:37.187Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T17:55:00.604Z][INFO] project:list-packages --> 200 (273 ms)
-[2026-12-27T17:55:04.750Z][INFO] project:list-packages <-- Request received
+[2026-12-27T22:42:37.577Z][INFO] project:list-packages --> 200 (390 ms)
+[2026-12-27T22:42:42.167Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T17:55:04.836Z][INFO] project:list-packages <-- Request received
+[2026-12-27T22:42:42.247Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T17:55:05.029Z][INFO] project:list-packages --> 200 (279 ms)
-[2026-12-27T17:55:05.171Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T22:42:42.437Z][INFO] project:list-packages --> 200 (270 ms)
+[2026-12-27T22:42:42.507Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T17:55:05.293Z][INFO] config:project:get-registries --> 200 (122 ms)
-[2026-12-27T17:55:05.295Z][INFO] project:list-packages --> 200 (459 ms)
-[2026-12-27T17:55:08.601Z][INFO] project:list-packages <-- Request received
+[2026-12-27T22:42:42.525Z][INFO] config:project:get-registries --> 200 (18 ms)
+[2026-12-27T22:42:42.527Z][INFO] project:list-packages --> 200 (280 ms)
+[2026-12-27T22:42:46.692Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T17:55:08.869Z][INFO] project:list-packages --> 200 (269 ms)
-[2026-12-27T17:55:13.980Z][INFO] project:list-packages <-- Request received
+[2026-12-27T22:42:46.964Z][INFO] project:list-packages --> 200 (271 ms)
+[2026-12-27T22:42:52.403Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T17:55:14.468Z][INFO] project:list-packages --> 200 (488 ms)
-[2026-12-27T18:56:14.746Z][INFO] project:list-packages <-- Request received
+[2026-12-27T22:42:52.968Z][INFO] project:list-packages --> 200 (565 ms)
+[2026-12-27T22:55:58.971Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T18:56:15.028Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T22:55:59.187Z][INFO] project:list-packages --> 200 (216 ms)
+[2026-12-27T22:55:59.231Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T18:56:15.323Z][INFO] config:project:get-registries --> 200 (295 ms)
-[2026-12-27T18:56:15.591Z][INFO] project:list-packages --> 200 (855 ms)
-[2026-12-27T19:01:15.159Z][INFO] project:list-packages <-- Request received
+[2026-12-27T22:55:59.240Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-12-27T22:58:28.190Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T19:01:15.503Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T22:58:28.376Z][INFO] project:list-packages --> 200 (186 ms)
+[2026-12-27T22:58:28.436Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T19:01:15.935Z][INFO] config:project:get-registries --> 200 (432 ms)
-[2026-12-27T19:01:16.159Z][INFO] project:list-packages --> 200 (1000 ms)
-[2026-12-27T19:03:04.094Z][INFO] project:list-packages <-- Request received
+[2026-12-27T22:58:28.444Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-27T23:08:42.227Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T19:03:04.285Z][INFO] project:list-packages --> 200 (191 ms)
-[2026-12-27T19:03:04.353Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:08:42.391Z][INFO] project:list-packages --> 200 (163 ms)
+[2026-12-27T23:08:42.466Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T19:03:04.363Z][INFO] config:project:get-registries --> 200 (9 ms)
-[2026-12-27T19:35:00.314Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:08:42.475Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-12-27T23:10:01.387Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T19:35:00.710Z][INFO] project:list-packages --> 200 (396 ms)
-[2026-12-27T19:35:00.820Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:10:01.557Z][INFO] project:list-packages --> 200 (170 ms)
+[2026-12-27T23:10:01.646Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T19:35:01.002Z][INFO] project:list-packages --> 200 (182 ms)
-[2026-12-27T19:35:02.505Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:10:01.655Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-12-27T23:16:11.818Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T19:35:02.678Z][INFO] project:list-packages --> 200 (173 ms)
-[2026-12-27T19:35:03.567Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:16:11.990Z][INFO] project:list-packages --> 200 (171 ms)
+[2026-12-27T23:16:12.067Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T19:35:03.749Z][INFO] project:list-packages --> 200 (181 ms)
-[2026-12-27T20:26:58.617Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:16:12.074Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-12-27T23:18:31.575Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T20:26:58.796Z][INFO] project:list-packages --> 200 (179 ms)
-[2026-12-27T20:26:58.867Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:18:31.737Z][INFO] project:list-packages --> 200 (162 ms)
+[2026-12-27T23:18:31.822Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T20:26:58.874Z][INFO] config:project:get-registries --> 200 (7 ms)
-[2026-12-27T20:31:09.334Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:18:31.830Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-27T23:19:50.117Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T20:31:09.516Z][INFO] project:list-packages --> 200 (182 ms)
-[2026-12-27T20:31:09.582Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:19:50.280Z][INFO] project:list-packages --> 200 (163 ms)
+[2026-12-27T23:19:50.347Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T20:31:09.592Z][INFO] config:project:get-registries --> 200 (10 ms)
-[2026-12-27T20:43:33.957Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:19:50.356Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-12-27T23:23:19.935Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T20:43:34.134Z][INFO] project:list-packages --> 200 (178 ms)
-[2026-12-27T20:43:34.268Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:23:20.129Z][INFO] project:list-packages --> 200 (194 ms)
+[2026-12-27T23:23:20.224Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T20:43:34.276Z][INFO] config:project:get-registries --> 200 (8 ms)
-[2026-12-27T20:56:08.424Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:23:20.233Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-12-27T23:24:23.440Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T20:56:08.648Z][INFO] project:list-packages --> 200 (225 ms)
-[2026-12-27T20:56:08.694Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:24:23.610Z][INFO] project:list-packages --> 200 (170 ms)
+[2026-12-27T23:24:23.692Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T20:56:08.704Z][INFO] config:project:get-registries --> 200 (10 ms)
-[2026-12-27T20:59:18.987Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:24:23.700Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-27T23:25:09.418Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T20:59:19.142Z][INFO] project:list-packages --> 200 (155 ms)
-[2026-12-27T20:59:19.225Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:25:09.578Z][INFO] project:list-packages --> 200 (159 ms)
+[2026-12-27T23:25:09.644Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T20:59:19.233Z][INFO] config:project:get-registries --> 200 (8 ms)
-[2026-12-27T21:04:29.091Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:25:09.652Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-27T23:27:03.775Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T21:04:29.280Z][INFO] project:list-packages --> 200 (189 ms)
-[2026-12-27T21:04:29.376Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:27:03.963Z][INFO] project:list-packages --> 200 (188 ms)
+[2026-12-27T23:27:04.040Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T21:04:29.385Z][INFO] config:project:get-registries --> 200 (9 ms)
-[2026-12-27T21:05:09.704Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:27:04.047Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-12-27T23:27:37.894Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T21:05:09.859Z][INFO] project:list-packages --> 200 (155 ms)
-[2026-12-27T21:05:09.949Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:27:37.917Z][INFO] packages:get-all-packageinfo <-- Request received
 params: {}
-[2026-12-27T21:05:09.958Z][INFO] config:project:get-registries --> 200 (9 ms)
-[2026-12-27T21:05:33.652Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:27:37.922Z][INFO] packages:get-all-packageinfo <-- Request received
 params: {}
-[2026-12-27T21:05:33.847Z][INFO] project:list-packages --> 200 (195 ms)
-[2026-12-27T21:05:33.952Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:27:37.984Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T21:05:33.961Z][INFO] config:project:get-registries --> 200 (9 ms)
-[2026-12-27T21:19:36.549Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:27:42.155Z][INFO] packages:get-all-packageinfo --> 200 (4233 ms)
+[2026-12-27T23:27:42.166Z][INFO] project:list-packages --> 200 (4182 ms)
+[2026-12-27T23:27:42.166Z][INFO] project:list-packages --> 200 (4272 ms)
+[2026-12-27T23:27:42.888Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.addressables@2.9.1"
+}
+[2026-12-27T23:27:42.891Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ads.ios-support@1.0.1"
+}
+[2026-12-27T23:27:42.893Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.asset-manager-for-unity@1.11.0"
+}
+[2026-12-27T23:27:42.897Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy@2.13.6"
+}
+[2026-12-27T23:27:42.902Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ide.rider@3.0.40"
+}
+[2026-12-27T23:27:42.904Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.learn.iet-framework@5.0.4"
+}
+[2026-12-27T23:27:42.905Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.learn.iet-framework.authoring@1.5.4"
+}
+[2026-12-27T23:27:42.907Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.mobile.notifications@2.4.3"
+}
+[2026-12-27T23:27:42.909Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.platformtoolkit@1.1.0"
+}
+[2026-12-27T23:27:42.910Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.polyspatial.extensions@3.2.2"
+}
+[2026-12-27T23:27:42.912Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.polyspatial.visionos@3.2.2"
+}
+[2026-12-27T23:27:43.207Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.project-auditor-rules@1.0.3"
+}
+[2026-12-27T23:27:43.209Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.scriptablebuildpipeline@2.6.2"
+}
+[2026-12-27T23:27:43.210Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.authentication@3.7.4"
+}
+[2026-12-27T23:27:43.211Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.friends@1.1.1"
+}
+[2026-12-27T23:27:43.213Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.moderation@1.0.2"
+}
+[2026-12-27T23:27:43.214Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.test-framework.performance@3.5.0"
+}
+[2026-12-27T23:27:43.216Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.androidxr-openxr@1.3.2"
+}
+[2026-12-27T23:27:43.217Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arcore@6.5.1"
+}
+[2026-12-27T23:27:43.218Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arfoundation@6.5.1"
+}
+[2026-12-27T23:27:45.112Z][INFO] packages:get-packageinfo --> 200 (1899 ms)
+[2026-12-27T23:27:45.349Z][INFO] packages:get-packageinfo --> 200 (2440 ms)
+[2026-12-27T23:27:45.355Z][INFO] packages:get-packageinfo --> 200 (2145 ms)
+[2026-12-27T23:27:45.578Z][INFO] packages:get-packageinfo --> 200 (2367 ms)
+[2026-12-27T23:27:45.740Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arkit@6.5.1"
+}
+[2026-12-27T23:27:45.745Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.compositionlayers@2.5.0"
+}
+[2026-12-27T23:27:45.903Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.hands@1.8.1"
+}
+[2026-12-27T23:27:45.904Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.interaction.toolkit@3.5.1"
+}
+[2026-12-27T23:27:46.503Z][INFO] packages:get-packageinfo --> 200 (3613 ms)
+[2026-12-27T23:27:46.521Z][INFO] packages:get-all-packageinfo <-- Request received
 params: {}
-[2026-12-27T21:19:36.714Z][INFO] project:list-packages --> 200 (165 ms)
-[2026-12-27T21:19:36.793Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:27:46.594Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T21:19:36.800Z][INFO] config:project:get-registries --> 200 (7 ms)
-[2026-12-27T21:29:31.525Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:27:46.717Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.management@4.6.1"
+}
+[2026-12-27T23:27:47.077Z][INFO] packages:get-packageinfo --> 200 (4170 ms)
+[2026-12-27T23:27:47.144Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.meta-openxr@2.5.1"
+}
+[2026-12-27T23:27:47.370Z][INFO] packages:get-packageinfo --> 200 (4468 ms)
+[2026-12-27T23:27:47.398Z][INFO] packages:get-packageinfo --> 200 (4493 ms)
+[2026-12-27T23:27:47.422Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.openxr@1.17.1"
+}
+[2026-12-27T23:27:47.476Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.visionos@3.2.2"
+}
+[2026-12-27T23:27:47.728Z][INFO] packages:get-packageinfo --> 200 (4514 ms)
+[2026-12-27T23:27:47.732Z][INFO] packages:get-packageinfo --> 200 (4839 ms)
+[2026-12-27T23:27:47.742Z][INFO] packages:get-packageinfo --> 200 (4838 ms)
+[2026-12-27T23:27:47.916Z][INFO] project:list-packages --> 200 (1322 ms)
+[2026-12-27T23:27:48.650Z][INFO] packages:get-packageinfo --> 200 (1933 ms)
+[2026-12-27T23:27:48.661Z][INFO] packages:get-packageinfo --> 200 (5751 ms)
+[2026-12-27T23:27:49.130Z][INFO] packages:get-packageinfo --> 200 (6218 ms)
+[2026-12-27T23:27:49.265Z][INFO] packages:get-packageinfo --> 200 (6058 ms)
+[2026-12-27T23:27:49.280Z][INFO] packages:get-packageinfo --> 200 (6392 ms)
+[2026-12-27T23:27:49.671Z][INFO] packages:get-packageinfo --> 200 (6775 ms)
+[2026-12-27T23:27:49.724Z][INFO] packages:get-packageinfo --> 200 (3979 ms)
+[2026-12-27T23:27:49.728Z][INFO] packages:get-packageinfo --> 200 (6512 ms)
+[2026-12-27T23:27:50.048Z][INFO] packages:get-packageinfo --> 200 (6839 ms)
+[2026-12-27T23:27:50.057Z][INFO] packages:get-packageinfo --> 200 (2913 ms)
+[2026-12-27T23:27:50.078Z][INFO] packages:get-packageinfo --> 200 (4175 ms)
+[2026-12-27T23:27:50.270Z][INFO] packages:get-packageinfo --> 200 (2794 ms)
+[2026-12-27T23:27:50.408Z][INFO] packages:get-packageinfo --> 200 (4668 ms)
+[2026-12-27T23:27:50.537Z][INFO] packages:get-packageinfo --> 200 (7320 ms)
+[2026-12-27T23:27:50.550Z][INFO] packages:get-packageinfo --> 200 (3126 ms)
+[2026-12-27T23:27:50.708Z][INFO] packages:get-packageinfo --> 200 (7490 ms)
+[2026-12-27T23:27:50.853Z][INFO] packages:get-packageinfo --> 200 (4949 ms)
+[2026-12-27T23:27:50.911Z][INFO] packages:get-all-packageinfo --> 200 (12994 ms)
+[2026-12-27T23:27:50.922Z][INFO] packages:get-all-packageinfo --> 200 (4401 ms)
+[2026-12-27T23:27:51.560Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ads@4.19.0"
+}
+[2026-12-27T23:27:51.593Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.formats.alembic@2.4.7"
+}
+[2026-12-27T23:27:51.594Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.memoryprofiler@1.1.12"
+}
+[2026-12-27T23:27:51.642Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ml-agents@4.1.0"
+}
+[2026-12-27T23:27:51.644Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.mobile.android-logcat@1.4.7"
+}
+[2026-12-27T23:27:51.645Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.netcode.gameobjects@2.13.3"
+}
+[2026-12-27T23:27:51.699Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.performance.profile-analyzer@1.4.2"
+}
+[2026-12-27T23:27:51.700Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.remote-config@4.2.5"
+}
+[2026-12-27T23:27:51.701Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.scriptablebuildpipeline@2.6.3"
+}
+[2026-12-27T23:27:51.702Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.deployment@1.7.2"
+}
+[2026-12-27T23:27:51.821Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.leaderboards@2.3.5"
+}
+[2026-12-27T23:27:51.822Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.multiplayer@2.3.3"
+}
+[2026-12-27T23:27:51.823Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.push-notifications@4.0.2"
+}
+[2026-12-27T23:27:51.824Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.tooling@1.4.1"
+}
+[2026-12-27T23:27:51.825Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.web.stripping-tool@1.3.0"
+}
+[2026-12-27T23:27:52.374Z][INFO] packages:get-packageinfo --> 200 (672 ms)
+[2026-12-27T23:27:52.381Z][INFO] packages:get-packageinfo --> 200 (681 ms)
+[2026-12-27T23:27:52.382Z][INFO] packages:get-packageinfo --> 200 (560 ms)
+[2026-12-27T23:27:52.382Z][INFO] packages:get-packageinfo --> 200 (559 ms)
+[2026-12-27T23:27:52.385Z][INFO] packages:get-packageinfo --> 200 (563 ms)
+[2026-12-27T23:27:52.386Z][INFO] packages:get-packageinfo --> 200 (562 ms)
+[2026-12-27T23:27:52.400Z][INFO] packages:get-packageinfo --> 200 (755 ms)
+[2026-12-27T23:27:52.401Z][INFO] packages:get-packageinfo --> 200 (702 ms)
+[2026-12-27T23:27:52.405Z][INFO] packages:get-packageinfo --> 200 (846 ms)
+[2026-12-27T23:27:52.411Z][INFO] packages:get-packageinfo --> 200 (710 ms)
+[2026-12-27T23:27:52.414Z][INFO] packages:get-packageinfo --> 200 (772 ms)
+[2026-12-27T23:27:52.417Z][INFO] packages:get-packageinfo --> 200 (823 ms)
+[2026-12-27T23:27:52.418Z][INFO] packages:get-packageinfo --> 200 (774 ms)
+[2026-12-27T23:27:52.422Z][INFO] packages:get-packageinfo --> 200 (828 ms)
+[2026-12-27T23:27:52.423Z][INFO] packages:get-packageinfo --> 200 (598 ms)
+[2026-12-27T23:28:03.820Z][INFO] project:add-remove-dependencies <-- Request received
 params: {}
-[2026-12-27T21:29:31.711Z][INFO] project:list-packages --> 200 (186 ms)
-[2026-12-27T21:29:31.825Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:28:04.471Z][INFO] Downloading package [com.unity.ai.navigation@2.0.17] from registry 'https://packages.unity.com'
+[2026-12-27T23:28:11.458Z][INFO] Finished downloading package [com.unity.ai.navigation@2.0.17] from registry 'https://packages.unity.com' (size: 8.89 MB, time: 6.9s)
+[2026-12-27T23:28:22.847Z][INFO] project:add-remove-dependencies --> 200 (19026 ms)
+[2026-12-27T23:28:22.989Z][INFO] project:add-remove-dependencies <-- Request received
 params: {}
-[2026-12-27T21:29:31.834Z][INFO] config:project:get-registries --> 200 (10 ms)
-[2026-12-27T21:34:10.440Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:28:23.499Z][INFO] project:add-remove-dependencies --> 200 (510 ms)
+[2026-12-27T23:28:23.962Z][INFO] project:resolve-packages <-- Request received
 params: {}
-[2026-12-27T21:34:10.853Z][INFO] project:list-packages --> 200 (413 ms)
-[2026-12-27T21:34:10.854Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:28:24.227Z][INFO] project:resolve-packages --> 200 (265 ms)
+[2026-12-27T23:28:24.359Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T21:34:11.022Z][INFO] project:list-packages --> 200 (168 ms)
-[2026-12-27T21:34:15.332Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:28:24.369Z][INFO] config:project:get-registries --> 200 (10 ms)
+[2026-12-27T23:28:24.378Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T21:34:15.498Z][INFO] project:list-packages --> 200 (166 ms)
-[2026-12-27T21:34:15.714Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:28:24.771Z][INFO] project:list-packages --> 200 (393 ms)
+[2026-12-27T23:28:46.481Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T21:34:16.040Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:28:46.605Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T21:34:16.133Z][INFO] project:list-packages --> 200 (419 ms)
-[2026-12-27T21:34:16.345Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:28:46.874Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T21:34:16.433Z][INFO] project:list-packages --> 200 (392 ms)
-[2026-12-27T21:34:16.587Z][INFO] project:list-packages --> 200 (242 ms)
-[2026-12-27T21:34:46.104Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:28:46.916Z][INFO] config:project:get-registries --> 200 (42 ms)
+[2026-12-27T23:28:47.087Z][INFO] project:list-packages --> 200 (606 ms)
+[2026-12-27T23:28:47.110Z][INFO] project:list-packages --> 200 (505 ms)
+[2026-12-27T23:28:51.044Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T21:34:46.254Z][INFO] project:list-packages --> 200 (150 ms)
-[2026-12-27T21:34:46.344Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:28:51.393Z][INFO] project:list-packages --> 200 (349 ms)
+[2026-12-27T23:29:04.917Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T21:34:46.352Z][INFO] config:project:get-registries --> 200 (8 ms)
-[2026-12-27T21:45:44.157Z][INFO] project:list-packages <-- Request received
+[2026-12-27T23:29:05.102Z][INFO] project:list-packages --> 200 (186 ms)
+[2026-12-27T23:29:05.160Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-27T21:45:44.607Z][INFO] config:project:get-registries <-- Request received
+[2026-12-27T23:29:05.171Z][INFO] config:project:get-registries --> 200 (10 ms)
+[2026-12-27T23:31:10.618Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-27T21:45:44.688Z][INFO] config:project:get-registries --> 200 (81 ms)
-[2026-12-27T21:45:44.690Z][INFO] project:list-packages --> 200 (532 ms)
+[2026-12-27T23:31:10.810Z][INFO] project:list-packages --> 200 (193 ms)
+[2026-12-27T23:31:10.885Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T23:31:10.896Z][INFO] config:project:get-registries --> 200 (11 ms)
+[2026-12-27T23:33:18.849Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:33:19.031Z][INFO] project:list-packages --> 200 (182 ms)
+[2026-12-27T23:33:19.090Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T23:33:19.098Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-12-27T23:33:29.137Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:33:29.312Z][INFO] project:list-packages --> 200 (175 ms)
+[2026-12-27T23:33:29.397Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T23:33:29.405Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-27T23:33:48.212Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:33:48.619Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:33:48.921Z][INFO] project:list-packages --> 200 (709 ms)
+[2026-12-27T23:33:48.940Z][INFO] project:list-packages --> 200 (322 ms)
+[2026-12-27T23:33:52.766Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:33:53.016Z][INFO] project:list-packages --> 200 (250 ms)
+[2026-12-27T23:33:53.379Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:33:53.542Z][INFO] project:list-packages --> 200 (163 ms)
+[2026-12-27T23:39:14.993Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:39:15.180Z][INFO] project:list-packages --> 200 (188 ms)
+[2026-12-27T23:39:15.240Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T23:39:15.246Z][INFO] config:project:get-registries --> 200 (6 ms)
+[2026-12-27T23:40:05.832Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:40:06.024Z][INFO] project:list-packages --> 200 (192 ms)
+[2026-12-27T23:40:06.092Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T23:40:06.100Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-27T23:42:32.588Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:42:32.786Z][INFO] project:list-packages --> 200 (197 ms)
+[2026-12-27T23:42:32.872Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T23:42:32.880Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-27T23:43:48.522Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:43:48.729Z][INFO] project:list-packages --> 200 (207 ms)
+[2026-12-27T23:43:48.803Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T23:43:48.812Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-12-27T23:44:37.047Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-27T23:44:37.234Z][INFO] project:list-packages --> 200 (187 ms)
+[2026-12-27T23:44:37.312Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-27T23:44:37.321Z][INFO] config:project:get-registries --> 200 (9 ms)

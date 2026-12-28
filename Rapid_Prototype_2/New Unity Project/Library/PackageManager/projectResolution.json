@@ -9,6 +9,16 @@
     "C:\\Program Files\\Unity 6000.5.11f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\BuiltInPackagesCombined.sha1"
   ],
   "outputs": {
+    "com.unity.ai.navigation@2.0.17": {
+      "name": "com.unity.ai.navigation",
+      "displayName": "AI Navigation",
+      "resolvedPath": "C:\\Users\\user\\Documents\\GitHub\\Reverse_Dating_Sim\\Rapid_Prototype_2\\New Unity Project\\Library\\PackageCache\\com.unity.ai.navigation@bb03111bde40",
+      "fingerprint": "bb03111bde40f24425d54baf2ddbbd9f0e732d83",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "2.0.17",
+      "source": "registry",
+      "testable": false
+    },
     "com.unity.ugui@2.5.0": {
       "name": "com.unity.ugui",
       "displayName": "uGUI",
